@@ -34,7 +34,7 @@ src/main/java/com/capstone/arfly
 | `controller` | HTTP 요청을 받아 `service`를 호출하고, 응답을 반환. 비즈니스 로직을 직접 담지 않음 |
 | `service` | 실제 비즈니스 로직, 트랜잭션 경계 |
 | `repository` | `JpaRepository`를 상속한 인터페이스, DB 쿼리 |
-| `domain` | JPA 엔티티. 도메인 규칙(예: 상태 변경 메서드)을 엔티티 안에 두는 걸 권장 |
+| `domain` | JPA 엔티티. 도메인 규칙을 엔티티 안에 두는 걸 권장 |
 | `dto` | 계층 간 데이터 전달 객체. 엔티티를 API 응답에 직접 노출하지 않기 위해 사용 |
 
 ## `common` 패키지
