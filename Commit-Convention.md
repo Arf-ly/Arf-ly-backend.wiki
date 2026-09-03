@@ -1,5 +1,3 @@
-# Commit Convention
-
 이 프로젝트는 [Conventional Commits](https://www.conventionalcommits.org/) 규칙을 따릅니다. **commitlint**로 커밋 메시지 형식을 검증하고, **lefthook**이 Git 훅(`commit-msg`)을 통해 커밋할 때마다 이 검증을 자동으로 실행합니다. 형식에 맞지 않는 커밋 메시지는 그 자리에서 커밋 자체가 거부됩니다.
 
 ## 형식
