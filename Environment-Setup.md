@@ -26,7 +26,7 @@ mise run setup
 | 변수 | 설명 |
 |---|---|
 | `DB_USER`, `DB_PASSWORD`, `DB_NAME` | 로컬 Postgres 계정 정보 (아래 3번의 docker-compose와 같은 값이면 됨) |
-| `ACCESS_SECRET`, `REFRESH_SECRET`, `PASSWORD_RESET_SECRET` | JWT 서명용 시크릿 (로컬에서 로그인 테스트만 되면 되므로 임의 문자열 가능) |
+| `ACCESS_SECRET`, `REFRESH_SECRET`, `PASSWORD_RESET_SECRET` | JWT 서명용 시크릿  |
 | `ACCESS_EXPIRATION`, `REFRESH_EXPIRATION`, `PASSWORD_RESET_EXPIRATION` | 토큰 만료 시간(분) |
 | `TEST_USER_ID`, `TEST_USER_PASSWORD` | 테스트 계정 |
 
