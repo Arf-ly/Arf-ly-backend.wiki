@@ -62,4 +62,4 @@ src/main/java/com/capstone/arfly
 
 ## DTO 네이밍
 
-요청은 `~Request`(또는 `~RequestDto`), 응답은 `~Response`(또는 `~ResponseDto`) 접미사를 붙입니다. 기존 코드에 두 스타일이 섞여 있는데, 새로 작성하는 코드는 `~Request` / `~Response` 형태를 우선 권장합니다.
+요청은 `~Request`(또는 `~RequestDto`), 응답은 `~Response`(또는 `~ResponseDto`) 접미사를 붙입니다.
