@@ -9,7 +9,6 @@ API 문서는 [springdoc-openapi](https://springdoc.org/)로 자동 생성됩니
 | 로컬 | http://localhost:8080/swagger-ui/index.html |
 | 운영 | `http://{EC2_HOST}:8080/swagger-ui/index.html` |
 
-원본 OpenAPI 스펙(JSON)은 `/v3/api-docs`에서 확인할 수 있습니다. 두 경로 모두 인증 없이 접근 가능하도록 Security 설정에서 예외 처리돼 있습니다.
 
 ## 인증(JWT)이 필요한 API 테스트하기
 
