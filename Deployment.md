@@ -44,4 +44,4 @@ flowchart LR
 ## 참고 사항
 
 - 현재 배포는 **무중단이 아닙니다** — `down` 후 `up`이라 배포 중 짧은 다운타임이 발생합니다.
-- 로컬 개발 환경([[모니터링]] 등)과 운영 환경(`docker-compose.prod.yml`)은 별도로 관리되며, 모니터링(Prometheus/Grafana/Loki)은 아직 운영에 반영되지 않았습니다.
+- 로컬 개발 환경([[Monitoring]] 등)과 운영 환경(`docker-compose.prod.yml`)은 별도로 관리되며, 모니터링(Prometheus/Grafana/Loki)은 아직 운영에 반영되지 않았습니다.
