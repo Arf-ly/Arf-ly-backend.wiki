@@ -6,7 +6,7 @@
 
 | 규칙 | 내용 |
 |---|---|
-| `palantir-java-format` | 4칸 들여쓰기 기반 포맷 (Google 스타일의 2칸 대신 채택) |
+| `palantir-java-format` | 4칸 들여쓰기 기반 포맷|
 | `importOrder` | import 순서 통일 |
 | `removeUnusedImports` | 사용하지 않는 import 자동 제거 |
 | `trimTrailingWhitespace` | 줄 끝 공백 제거 |
