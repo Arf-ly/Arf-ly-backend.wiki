@@ -8,4 +8,3 @@ Arf-ly 백엔드 프로젝트의 기술 문서입니다. README에는 프로젝�
 | [[개발 환경 세팅]] | 로컬 개발 환경 구성 방법 |
 | [[모니터링]] | Prometheus / Grafana / Loki 사용법 |
 | [[배포 구조]] | 현재 배포 파이프라인 |
-| [[API 문서]] | Swagger/OpenAPI 안내 |
