@@ -12,9 +12,9 @@
 | `trimTrailingWhitespace` | 줄 끝 공백 제거 |
 | `endWithNewline` | 파일 끝 개행 보장 |
 | `formatAnnotations` | 어노테이션이 여러 개일 때 줄바꿈 정리 |
-| `ratchetFrom origin/main` | `main` 대비 변경된 파일만 검사 (기존 코드 전체 재포맷 방지) |
+| `ratchetFrom origin/main` | `main` 대비 변경된 파일만 검사 |
 
-포맷 위반은 커밋 시 **자동으로 고쳐지고 재스테이징**됩니다 (`spotlessApply`).
+포맷 위반은 커밋 시 **자동으로 고쳐지고 재스테이징**됩니다.
 
 ## 린터 (Checkstyle)
 
